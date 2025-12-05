@@ -1,0 +1,121 @@
+body{
+    background-color:#FFC72C ;
+    color: #1E1E1E;
+    min-width: 100vh;
+    flex-direction: column;
+}
+
+h1{
+    text-align: center;
+    color:yellow;
+    background-color: rgb(245, 0, 0);
+    text-shadow: 0px 5px 2px rgb(143, 6, 6);
+    
+  font-family: "Bungee", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+h2{text-align: center;
+color: orange;
+background-color: #ff3300;
+text-shadow: 0px 1px 2px rgb(168, 97, 4);
+font-family: "Bungee", sans-serif;
+font-weight: 900;
+font-style: normal;
+}
+h3{color: red;
+text-shadow: 0px 1px 2px rgb(168, 97, 4);
+font-family: "Bungee", sans-serif;
+font-weight: 700;
+font-style: normal;
+
+}
+strong{
+Font-family: "Bungee", sans-serif;
+font-weight: 800;
+font-style: normal;
+
+    color: orangered;}
+em{
+    color: green}
+
+p{
+Font-family: "Bungee", sans-serif;
+font-weight: 200;
+font-style: normal;
+color: #1E1E1E;
+}
+
+.centro{
+    text-align: center;
+
+}
+ul{
+Font-family: "Bungee", sans-serif;
+font-weight: 400;
+}
+li{Font-family: "Bungee", sans-serif;
+font-weight: 500;}
+.ulpaginas
+{
+color :#fc8701ea; 
+display: flex;
+text-align: center;
+justify-content: center;
+justify-items: center;
+Font-family: "Bungee", sans-serif;
+font-weight: 600;
+}
+nav
+{display: flex;
+ justify-content: center;
+}
+nav ul{
+    display: flex;
+    gap: 40px;
+}
+footer{
+text-align: center;
+Font-family: "Bungee", sans-serif;
+font-weight: 700;
+font-style: normal;
+
+}
+.formulario {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 20px 0;
+}
+.soundcloud {
+    max-width: 1000px;
+    width: 90%;
+    margin: 0;
+}
+a:link {
+    color: rgb(255, 94, 0);
+}
+a:visited {
+    color: rgb(210, 30, 30);
+}
+a:hover {
+    background-color: rgb(245, 169, 70);
+    font-size: 18px;
+    border-radius: 20px;
+    text-shadow: 0 0 3px rgb(255, 208, 0);
+}
+a:active {
+    background-color: red;
+}
+.hero {
+    padding: 50px ;
+    font-size: 10,5;
+    background-image: url(https://media.gq.com.mx/photos/5ea0be2ead60ed0009944d70/16:9/w_1920,c_limit/better-call-saul-y-como-el-final-se-revela-en-breaking-bad.jpg);}
+.box{
+    border: width 2px;
+    border-style: solid;
+    padding: auto;
+    background-color: #ec905b;
+
+}
